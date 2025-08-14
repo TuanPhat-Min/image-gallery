@@ -1,27 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Image Hover Preview</title>
+    <title>Interactive Image Preview</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <h1>Image Gallery</h1>
+    <header>
+        <h1>Interactive Image Preview</h1>
+        <p>Hover over an image to see it here.</p>
+    </header>
+
+    <!-- Main preview area -->
     <div id="image">
         Hover over an image below to display here.
     </div>
-    <div class="gallery">
-        <img src="https://www.explore.com/img/gallery/the-50-most-incredible-landscapes-in-the-whole-entire-world/l-intro-1672072042.jpg" alt="Beautiful Landscape" onmouseover="upDate(this)"
-            onmouseout="undo()">
-        <img src="https://cdn.wallpapersafari.com/58/24/ShQBRO.jpg" alt="City at Night" onmouseover="upDate(this)"
-            onmouseout="undo()">
-        <img src="https://th.bing.com/th/id/R.22709b35665c652aa67933a0b8844bbf?rik=kycICja%2bAnaJaw&pid=ImgRaw&r=0" alt="Sunny Beach" onmouseover="upDate(this)"
-            onmouseout="undo()">
+
+    <!-- Thumbnail gallery -->
+    <div id="gallery">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=300" 
+             alt="Sunset over the ocean" 
+             onmouseover="upDate(this)" 
+             onmouseleave="undo()">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=300" 
+             alt="Mountain landscape" 
+             onmouseover="upDate(this)" 
+             onmouseleave="undo()">
+        <img src="https://images.unsplash.com/photo-1494783367193-149034c05e8f?w=300" 
+             alt="City skyline at night" 
+             onmouseover="upDate(this)" 
+             onmouseleave="undo()">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=300" 
+             alt="Forest trail" 
+             onmouseover="upDate(this)" 
+             onmouseleave="undo()">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?ixlib=rb-4.0.3&w=300" 
+             alt="Desert dunes" 
+             onmouseover="upDate(this)" 
+             onmouseleave="undo()">
+        <img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?w=300" 
+             alt="Snowy mountains" 
+             onmouseover="upDate(this)" 
+             onmouseleave="undo()">
     </div>
+
     <script src="script.js"></script>
 </body>
-
 </html>
